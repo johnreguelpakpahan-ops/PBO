@@ -1,0 +1,72 @@
+Berikut adalah contoh kode program sederhana untuk masing-masing jenis Unchecked Exception (RuntimeException) yang disebutkan di atas:
+
+1. NullPointerException
+Terjadi ketika Anda mencoba mengakses properti atau method dari sebuah objek yang nilainya masih null (belum diinisialisasi).   
+PDF
++ 1
+
+Java
+public class NullPointerDemo {
+    public static void main(String[] args) {
+        String s = null;
+        // Baris ini akan melempar NullPointerException karena objek 's' bernilai null
+        System.out.println(s.length());[cite: 70]
+    }
+}
+2. ArithmeticException
+Terjadi karena kesalahan operasi matematika, yang paling sering adalah membagi angka dengan nol (/ by zero).   
+PDF
++ 1
+
+Java
+public class ArithmeticDemo {
+    public static void main(String[] args) {
+        int i = 1;
+        int j = 0;
+        // Baris ini akan melempar ArithmeticException karena pembagian dengan angka 0
+        System.out.println(i / j);[cite: 68]
+    }
+}
+3. ArrayIndexOutOfBoundsException
+Terjadi ketika program mencoba mengakses indeks array yang berada di luar batas ukurannya.   
+PDF
++ 1
+
+Java
+public class ArrayBoundDemo {
+    public static void main(String[] args) {
+        int[] arr = new int[3]; // Ukuran array hanya 3 (indeks 0, 1, 2)
+        
+        // Baris ini akan melempar ArrayIndexOutOfBoundsException karena indeks ke-5 tidak ada
+        System.out.println(arr[5]);[cite: 67]
+    }
+}
+4. NumberFormatException
+Terjadi ketika metode konversi string gagal mengubah teks (misalnya huruf atau karakter non-angka) menjadi format angka.   
+PDF
++ 1
+
+Java
+public class NumberFormatDemo {
+    public static void main(String[] args) {
+        String text = "abc";
+        
+        // Baris ini akan melempar NumberFormatException karena "abc" tidak bisa diubah ke integer
+        int number = Integer.parseInt(text);[cite: 69]
+        System.out.println(number);
+    }
+}
+5. ClassCastException
+Terjadi saat Anda memaksa mengubah tipe data objek (casting) ke kelas lain yang tidak kompatibel secara hierarki objek.   
+PDF
+
+Java
+public class ClassCastDemo {
+    public static void main(String[] args) {
+        Object obj = "Ini adalah sebuah String";
+        
+        // Baris ini akan melempar ClassCastException 
+        // karena objek bertipe String tidak bisa dipaksa di-cast menjadi Integer
+        Integer angka = (Integer) obj; 
+    }
+}
