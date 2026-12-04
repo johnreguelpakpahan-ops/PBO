@@ -1,0 +1,4 @@
+Java programming is fun and powerful.
+Streams and files are important concepts.
+Processing text helps solve problems.
+Strong programming skills require practice.

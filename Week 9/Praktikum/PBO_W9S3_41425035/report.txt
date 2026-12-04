@@ -1,0 +1,56 @@
+=== TEXT PROCESSING REPORT ===
+Total lines      : 4
+Total words      : 22
+Total characters : 158
+Total sentences  : 4
+Average words per line: 5,50
+
+=== CHARACTER FREQUENCY ===
+'r' : 14
+'e' : 13
+'s' : 13
+'a' : 10
+'i' : 9
+'n' : 9
+'o' : 9
+'p' : 9
+'t' : 8
+'l' : 7
+'m' : 7
+'g' : 6
+'c' : 5
+'.' : 4
+'f' : 3
+'u' : 3
+'d' : 2
+'v' : 2
+'b' : 1
+'h' : 1
+'j' : 1
+'k' : 1
+'q' : 1
+'w' : 1
+'x' : 1
+
+=== MOST FREQUENT WORDS ===
+Kata paling sering: and (2 kali)
+and : 2
+programming : 2
+are : 1
+concepts : 1
+files : 1
+fun : 1
+helps : 1
+important : 1
+is : 1
+java : 1
+powerful : 1
+practice : 1
+problems : 1
+processing : 1
+require : 1
+skills : 1
+solve : 1
+streams : 1
+strong : 1
+text : 1

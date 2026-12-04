@@ -1,0 +1,4 @@
+Alex,25,Computer Science
+Bob,30,Mathematics
+Charlie,22,Physics
+Dina,21,Information Systems

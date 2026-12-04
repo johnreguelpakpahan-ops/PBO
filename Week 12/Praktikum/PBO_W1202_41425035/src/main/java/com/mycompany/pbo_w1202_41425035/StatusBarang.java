@@ -1,0 +1,6 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.pbo_w1202_41425035;
+public enum StatusBarang { TERSEDIA, DISEWA, PERBAIKAN, DITITIPKAN }
